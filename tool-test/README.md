@@ -15,6 +15,8 @@
 ## 快速开始
 
 ```bash
+cd tool-test
+
 # 安装依赖
 npm install
 
@@ -36,11 +38,13 @@ node src/tool-file-read.mjs
 ## 项目结构
 
 ```
-├── src/
-│   ├── hello-langChain.mjs   # 基础模型调用
-│   └── tool-file-read.mjs    # 工具调用 + 读文件示例
-├── .env.example              # 环境变量模板
-└── package.json
+ai-demo/
+└── tool-test/                # LangChain 示例代码
+    ├── src/
+    │   ├── hello-langChain.mjs   # 基础模型调用
+    │   └── tool-file-read.mjs    # 工具调用 + 读文件示例
+    ├── .env.example              # 环境变量模板
+    └── package.json
 ```
 
 ## 注意事项
